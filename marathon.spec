@@ -3,7 +3,7 @@
 
 Name:		marathon
 Version:	20150620
-Release:	1
+Release:	2
 Summary:	3D first-person shooter game
 License:	GPL
 Group:		Games/Arcade
